@@ -41,13 +41,13 @@ merge #IssueNumber -> branch name
 
 
 ## ✅ Type 정의
-- **[init]** : 기초 세팅
-- **[feature]** : 기능 구현
-- **[add]** : 새 파일 생성
-- **[mod]** : 큰 단위의 코드 수정 (로직 수정 등)
-- **[chore]** : 작은 단위의 코드 수정 (변수/함수명 수정 등)
-- **[delete]** : 코드 삭제
-- **[fix]** : 버그 수정
-- **[merge]** : 브랜치 병합
-- **[refactor]** : 코드 리팩토링
-- **[docs]** : GitHub README/wiki 문서 작성
+- **[Init]** : 기초 세팅
+- **[Feature]** : 기능 구현
+- **[Add]** : 새 파일 생성
+- **[Mod]** : 큰 단위의 코드 수정 (로직 수정 등)
+- **[Chore]** : 작은 단위의 코드 수정 (변수/함수명 수정 등)
+- **[Delete]** : 코드 삭제
+- **[Fix]** : 버그 수정
+- **[Merge]** : 브랜치 병합
+- **[Refactor]** : 코드 리팩토링
+- **[Docs]** : GitHub README/wiki 문서 작성
