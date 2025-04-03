@@ -1,5 +1,3 @@
-# 🚀 Git Workflow Guide
-
 ## 1️⃣ 이슈 생성
 ```
 [Type] 작업 내용
