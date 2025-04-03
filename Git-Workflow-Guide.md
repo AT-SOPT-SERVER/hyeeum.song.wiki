@@ -7,7 +7,7 @@
 
 ## 2️⃣ 브랜치 생성
 ```
-BranchType/#IssueNumber-작업 내용
+branchType/#IssueNumber-작업 내용
 ```
 ✅ 예시: `init/#1-project-init`
 
