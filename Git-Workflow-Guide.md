@@ -21,7 +21,7 @@ branchType/#IssueNumber-작업 내용
 
 ## 4️⃣ PR 올리기
 ```
-[Type]/#IssueNumber: 작업 내용
+[Type/#IssueNumber] 작업 내용
 ```
 ✅ 예시: `[Add/#1] add readme.md`
 
