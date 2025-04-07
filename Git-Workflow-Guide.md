@@ -9,7 +9,7 @@
 ```
 branchType/#IssueNumber-작업 내용
 ```
-✅ 예시: `init/#1-project-init`
+✅ 예시: `feature/#1-project-init`
 
 
 ## 3️⃣ 작업하기 - 커밋 메시지
