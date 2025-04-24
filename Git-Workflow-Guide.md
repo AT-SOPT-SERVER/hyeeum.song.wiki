@@ -42,6 +42,7 @@ merge #IssueNumber -> branch name
 
 ## ✅ Type 정의
 - **[Init]** : 기초 세팅
+- **[Setting]** : (기초 세팅이 아닌) 세팅
 - **[Feature]** : 기능 구현
 - **[Add]** : 새 파일 생성
 - **[Mod]** : 큰 단위의 코드 수정 (로직 수정 등)
